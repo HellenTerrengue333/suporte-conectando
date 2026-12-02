@@ -1,0 +1,784 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #eaf4fc;
+  color: #172033;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  border: 0;
+}
+
+/* LOGIN */
+
+.telaLogin {
+  min-height: 100vh;
+  width: 100%;
+  background: #eaf4fc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px 20px;
+}
+
+.cardLogin {
+  width: 100%;
+  max-width: 430px;
+  background: #ffffff;
+  border: 1px solid #dce8f3;
+  border-radius: 18px;
+  padding: 38px 42px 42px;
+  box-shadow: 0 8px 30px rgba(45, 91, 125, 0.1);
+  text-align: center;
+}
+
+.logoLogin {
+  width: 115px;
+  height: 115px;
+  margin: 0 auto 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logoLogin img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.cardLogin h1 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #14243a;
+}
+
+.subtituloLogin {
+  margin-top: 6px;
+  font-size: 14px;
+  color: #7b8798;
+}
+
+.formLogin {
+  margin-top: 30px;
+  text-align: left;
+}
+
+.formLogin label {
+  display: block;
+  margin-bottom: 7px;
+  color: #34445a;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.formLogin input {
+  width: 100%;
+  height: 46px;
+  margin-bottom: 18px;
+  padding: 0 14px;
+  border: 1px solid #d6e3ed;
+  border-radius: 9px;
+  outline: none;
+  background: #f7fbfe;
+  color: #172033;
+  font-size: 14px;
+}
+
+.formLogin input:focus {
+  border-color: #0d5cab;
+  background: #ffffff;
+}
+
+.formLogin input::placeholder {
+  color: #a1aab6;
+}
+
+.erroLogin {
+  margin: -5px 0 15px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: #fff1f1;
+  border: 1px solid #f1caca;
+  color: #c0392b;
+  font-size: 13px;
+  text-align: center;
+}
+
+.botaoEntrar {
+  width: 100%;
+  height: 46px;
+  border-radius: 9px;
+  background: #0d5cab;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.botaoEntrar:hover {
+  background: #084b8c;
+}
+
+/* CENTRAL DE SUPORTE */
+
+.app {
+  min-height: 100vh;
+  background: #eaf4fc;
+}
+
+.topo {
+  height: 78px;
+  background: #ffffff;
+  border-bottom: 1px solid #dce8f3;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 32px;
+}
+
+.logoArea {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.logoIcone {
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.logoIcone img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.logoArea h1 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #14243a;
+}
+
+.logoArea p {
+  margin-top: 3px;
+  font-size: 13px;
+  color: #7b8798;
+}
+
+.atendente {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.avatarAtendente {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #e4f1fc;
+  color: #0d5cab;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.atendente strong {
+  display: block;
+  font-size: 14px;
+  color: #172033;
+}
+
+.atendente span {
+  display: block;
+  margin-top: 2px;
+  font-size: 12px;
+  color: #20a66a;
+}
+
+.botaoSair {
+  height: 36px;
+  padding: 0 13px;
+  margin-left: 8px;
+  border-radius: 8px;
+  background: #eef5fa;
+  color: #0d5cab;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.botaoSair:hover {
+  background: #dfeef9;
+}
+
+.conteudo {
+  height: calc(100vh - 78px);
+  display: flex;
+  padding: 18px;
+  gap: 18px;
+  overflow: hidden;
+}
+
+.listaConversas {
+  width: 370px;
+  min-width: 370px;
+  background: #ffffff;
+  border: 1px solid #dce8f3;
+  border-radius: 14px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 4px 18px rgba(45, 91, 125, 0.06);
+}
+
+.cabecalhoConversas {
+  padding: 25px 22px 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.cabecalhoConversas h2 {
+  font-size: 20px;
+  color: #172033;
+}
+
+.cabecalhoConversas p {
+  margin-top: 5px;
+  font-size: 13px;
+  color: #8993a3;
+}
+
+.contadorConversas {
+  min-width: 30px;
+  height: 30px;
+  padding: 0 9px;
+  border-radius: 15px;
+  background: #e6f3fd;
+  color: #0d5cab;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.campoBusca {
+  margin: 0 18px 15px;
+  height: 42px;
+  background: #f4f9fd;
+  border: 1px solid #dce8f3;
+  border-radius: 9px;
+  display: flex;
+  align-items: center;
+  padding: 0 12px;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.campoBusca span {
+  font-size: 22px;
+  color: #8993a3;
+}
+
+.campoBusca input {
+  width: 100%;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  font-size: 13px;
+  color: #172033;
+}
+
+.conversas {
+  flex: 1;
+  overflow-y: auto;
+  min-height: 0;
+}
+
+.conversa {
+  width: 100%;
+  min-height: 91px;
+  padding: 15px 18px;
+  background: #ffffff;
+  border-bottom: 1px solid #eef3f7;
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  text-align: left;
+  cursor: pointer;
+  position: relative;
+  transition: background 0.2s;
+}
+
+.conversa:hover {
+  background: #f5faff;
+}
+
+.conversaAtiva {
+  background: #eaf5fd;
+  border-left: 3px solid #0d5cab;
+}
+
+.avatarUsuario {
+  flex-shrink: 0;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #dceefa;
+  color: #0d5cab;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.informacoesConversa {
+  min-width: 0;
+  flex: 1;
+}
+
+.linhaNome {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.linhaNome strong {
+  color: #172033;
+  font-size: 14px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.linhaNome span {
+  flex-shrink: 0;
+  font-size: 11px;
+  color: #929baa;
+}
+
+.assunto {
+  display: block;
+  margin-top: 5px;
+  color: #0d5cab;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.informacoesConversa p {
+  margin-top: 5px;
+  color: #7b8493;
+  font-size: 12px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.pontoNova {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #e99b21;
+  margin-top: 17px;
+  flex-shrink: 0;
+}
+
+.semConversas {
+  padding: 30px 20px;
+  text-align: center;
+  color: #8a94a4;
+  font-size: 13px;
+}
+
+.areaAtendimento {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  border: 1px solid #dce8f3;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 4px 18px rgba(45, 91, 125, 0.06);
+}
+
+.cabecalhoAtendimento {
+  height: 79px;
+  min-height: 79px;
+  background: #ffffff;
+  border-bottom: 1px solid #e3edf5;
+  padding: 0 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.usuarioAtendimento {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.avatarGrande {
+  width: 46px;
+  height: 46px;
+  min-width: 46px;
+  border-radius: 50%;
+  background: #dceefa;
+  color: #0d5cab;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+}
+
+.usuarioAtendimento h2 {
+  font-size: 16px;
+  color: #172033;
+}
+
+.usuarioAtendimento p {
+  margin-top: 4px;
+  font-size: 12px;
+  color: #7f8998;
+}
+
+.statusAtendimento {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #697587;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.statusAtendimento span {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #20a66a;
+}
+
+.mensagens {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 28px 35px;
+  background: #eef7fd;
+}
+
+.dataMensagem {
+  width: fit-content;
+  margin: 0 auto 24px;
+  padding: 6px 13px;
+  border-radius: 15px;
+  background: #dcecf8;
+  color: #6e8092;
+  font-size: 11px;
+}
+
+.mensagem {
+  max-width: 620px;
+  padding: 13px 16px 10px;
+  margin-bottom: 16px;
+  border-radius: 12px;
+  position: relative;
+}
+
+.mensagem.recebida {
+  background: #ffffff;
+  border: 1px solid #dce8f1;
+  border-top-left-radius: 4px;
+  margin-right: auto;
+}
+
+.mensagem.enviada {
+  background: #0d5cab;
+  color: #ffffff;
+  border-top-right-radius: 4px;
+  margin-left: auto;
+}
+
+.mensagemNome {
+  font-size: 11px;
+  color: #0d5cab;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.mensagemNomeAtendente {
+  color: #ffffff;
+}
+
+.mensagem p {
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.mensagem span {
+  display: block;
+  margin-top: 7px;
+  text-align: right;
+  font-size: 10px;
+  opacity: 0.65;
+}
+
+.areaResposta {
+  min-height: 82px;
+  padding: 16px 25px;
+  background: #ffffff;
+  border-top: 1px solid #dce8f3;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.areaResposta input {
+  flex: 1;
+  min-width: 0;
+  height: 48px;
+  border: 1px solid #d6e3ed;
+  border-radius: 10px;
+  outline: none;
+  padding: 0 15px;
+  background: #f5faff;
+  color: #172033;
+  font-size: 13px;
+}
+
+.areaResposta input:focus {
+  border-color: #0d5cab;
+  background: #ffffff;
+}
+
+.areaResposta button {
+  width: 48px;
+  min-width: 48px;
+  height: 48px;
+  border-radius: 10px;
+  background: #0d5cab;
+  color: #ffffff;
+  cursor: pointer;
+  font-size: 18px;
+  transition: 0.2s;
+}
+
+.areaResposta button:hover {
+  background: #084b8c;
+}
+
+/* TELAS MENORES */
+
+@media (max-width: 1100px) {
+  .listaConversas {
+    width: 320px;
+    min-width: 320px;
+  }
+
+  .cabecalhoAtendimento {
+    padding: 0 18px;
+  }
+
+  .mensagens {
+    padding: 24px 20px;
+  }
+}
+
+@media (max-width: 800px) {
+  .topo {
+    padding: 0 15px;
+  }
+
+  .logoArea {
+    gap: 9px;
+  }
+
+  .logoIcone {
+    width: 44px;
+    height: 44px;
+  }
+
+  .logoArea h1 {
+    font-size: 16px;
+  }
+
+  .logoArea p {
+    font-size: 12px;
+  }
+
+  .conteudo {
+    padding: 10px;
+    gap: 10px;
+    overflow-x: auto;
+    overflow-y: hidden;
+  }
+
+  .listaConversas {
+    width: 300px;
+    min-width: 300px;
+  }
+
+  .areaAtendimento {
+    width: calc(100vw - 320px);
+    min-width: 380px;
+  }
+
+  .statusAtendimento {
+    display: none;
+  }
+
+  .atendente {
+    gap: 8px;
+  }
+
+  .atendente strong {
+    display: block;
+    font-size: 13px;
+  }
+
+  .atendente span {
+    display: block;
+    font-size: 11px;
+  }
+
+  .botaoSair {
+    display: block;
+    height: 34px;
+    padding: 0 10px;
+  }
+
+  .avatarAtendente {
+    width: 38px;
+    height: 38px;
+  }
+}
+
+@media (max-width: 600px) {
+  .telaLogin {
+    padding: 20px 15px;
+  }
+
+  .cardLogin {
+    max-width: 400px;
+    padding: 30px 25px 35px;
+  }
+
+  .logoLogin {
+    width: 95px;
+    height: 95px;
+  }
+
+  .cardLogin h1 {
+    font-size: 21px;
+  }
+
+  .topo {
+    height: 70px;
+    padding: 0 10px;
+  }
+
+  .conteudo {
+    height: calc(100vh - 70px);
+  }
+
+  .listaConversas {
+    width: 280px;
+    min-width: 280px;
+  }
+
+  .areaAtendimento {
+    min-width: 360px;
+  }
+
+  .logoArea h1 {
+    font-size: 14px;
+  }
+
+  .logoArea p {
+    display: none;
+  }
+
+  .atendente {
+    gap: 6px;
+  }
+
+  .atendente strong {
+    display: block;
+    font-size: 12px;
+  }
+
+  .atendente span {
+    display: block;
+    font-size: 10px;
+  }
+
+  .avatarAtendente {
+    width: 34px;
+    height: 34px;
+  }
+
+  .botaoSair {
+    display: block;
+    height: 32px;
+    padding: 0 8px;
+    font-size: 11px;
+    margin-left: 3px;
+  }
+
+  .cabecalhoAtendimento {
+    height: 70px;
+    min-height: 70px;
+    padding: 0 12px;
+  }
+
+  .mensagens {
+    padding: 18px 12px;
+  }
+
+  .areaResposta {
+    min-height: 72px;
+    padding: 10px;
+  }
+
+  .areaResposta input {
+    height: 44px;
+  }
+
+  .areaResposta button {
+    width: 44px;
+    min-width: 44px;
+    height: 44px;
+  }
+
+  .mensagem {
+    max-width: 85%;
+  }
+}
